@@ -162,6 +162,12 @@
         "price": 1449.0,
         "in_stock": true,
         "source": "jsonld-validated"
+      },
+      {
+        "date": "2026-11-29",
+        "price": 1449.0,
+        "in_stock": true,
+        "source": "jsonld-validated"
       }
     ]
   },
@@ -325,6 +331,12 @@
       },
       {
         "date": "2026-11-28",
+        "price": 749.0,
+        "in_stock": true,
+        "source": "jsonld-validated"
+      },
+      {
+        "date": "2026-11-29",
         "price": 749.0,
         "in_stock": true,
         "source": "jsonld-validated"
@@ -555,6 +567,12 @@
       },
       {
         "date": "2026-11-28",
+        "price": 610.5,
+        "in_stock": true,
+        "source": "jsonld-validated"
+      },
+      {
+        "date": "2026-11-29",
         "price": 610.5,
         "in_stock": true,
         "source": "jsonld-validated"
